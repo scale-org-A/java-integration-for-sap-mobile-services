@@ -1,0 +1,17 @@
+{
+  "name": "prepare-mobile-services-app",
+  "version": "0.0.1",
+  "description": "",
+  "main": "index.js",
+  "author": "SAP SE",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "node $LERNA_ROOT_PATH/scripts/build.js"
+  },
+  "dependencies": {
+    "@actions/core": "^3.0.0",
+    "@actions/github": "^9.0.0",
+    "@sap/xssec": "^4.0.0",
+    "got": "^15.0.0"
+  }
+}
